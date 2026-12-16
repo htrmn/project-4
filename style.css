@@ -1,0 +1,365 @@
+/* Global layout */
+body {
+  min-width: 320px;
+}
+
+.container {
+  width: min(100%, var(--page-width));
+}
+
+.site-header {
+  border-bottom: var(--border-width) var(--border-style) var(--border-color);
+  background: var(--nav-background);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: var(--space-4);
+}
+
+.site-title {
+  color: var(--primary-text);
+  font-size: var(--text-size-lg);
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.site-logo {
+  display: block;
+  width: clamp(7rem, 18vw, 9.5rem);
+  height: auto;
+}
+
+.menu-toggle,
+.button {
+  min-height: 44px;
+}
+
+.site-nav {
+  order: 1;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+}
+
+.site-links {
+  display: none;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: var(--space-2) 0 0;
+  list-style: none;
+}
+
+.site-nav.is-open .site-links {
+  display: flex;
+}
+
+.site-links a {
+  display: block;
+  padding: var(--space-3) 0;
+  color: var(--nav-text);
+  text-decoration: none;
+}
+
+.site-links a:hover,
+.site-links a[aria-current="page"] {
+  color: var(--nav-hover);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+
+/* Home */
+.home-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-block: var(--space-12) var(--space-8);
+}
+
+.eyebrow {
+  margin-block-end: var(--space-3);
+  font-size: var(--text-size-sm);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.home-intro h1 {
+  margin-block-end: var(--space-4);
+  letter-spacing: -0.045em;
+}
+
+.home-intro h1 span {
+  color: var(--primary-500);
+}
+
+.intro-copy {
+  max-width: 38rem;
+  font-size: var(--text-size-lg);
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-4);
+  font-weight: 500;
+}
+
+.favorite-section {
+  padding-block: var(--space-8) var(--space-16);
+}
+
+.section-inner h2 {
+  margin-block-end: var(--space-2);
+}
+
+.section-note {
+  max-width: 40rem;
+  color: var(--alternate-text);
+}
+
+.favorite-list {
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  border-top: 1px solid var(--border-color);
+  list-style: none;
+}
+
+.favorite-list li {
+  display: flex;
+  gap: var(--space-4);
+  align-items: baseline;
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--border-color);
+  font-size: var(--text-size-lg);
+}
+
+.list-index {
+  color: var(--neutral-700);
+  font-size: var(--text-size-sm);
+}
+
+/* Interior pages */
+.page-main {
+  min-height: 65vh;
+  padding-block: var(--space-12) 0;
+}
+
+.page-heading {
+  max-width: 50rem;
+  margin-block-end: var(--space-12);
+}
+
+.page-heading h1 {
+  letter-spacing: -0.04em;
+}
+
+.text-columns {
+  display: grid;
+  gap: var(--space-8);
+  max-width: 58rem;
+}
+
+.text-columns h2,
+.video-details h2,
+.album-details h2 {
+  margin-block-end: var(--space-3);
+}
+
+.album-feature {
+  display: grid;
+  gap: var(--space-8);
+  align-items: center;
+  max-width: 58rem;
+}
+
+.album-cover-group {
+  min-width: 0;
+}
+
+.album-artwork {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.album-artwork img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--primary-text);
+  object-fit: cover;
+}
+
+.media-genre {
+  margin-block: var(--space-3) 0;
+  color: var(--primary-text);
+  font-size: var(--text-size-sm);
+  text-align: center;
+}
+
+.media-genre:empty {
+  display: none;
+}
+
+.album-artist {
+  margin-block: calc(var(--space-2) * -1) var(--space-4);
+  color: var(--neutral-700);
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  max-width: 58rem;
+  margin-block-start: var(--space-8);
+  padding-block-start: var(--space-4);
+  border-top: 1px solid var(--border-color);
+}
+
+.carousel-arrow {
+  min-width: 44px;
+  padding: var(--space-2);
+}
+
+.carousel-indicators {
+  display: flex;
+  align-items: center;
+}
+
+.carousel-dot {
+  display: grid;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.carousel-dot::before {
+  width: 0.75rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--primary-text);
+  border-radius: 50%;
+  content: "";
+}
+
+.carousel-dot[aria-current="true"]::before {
+  background: var(--primary-text);
+}
+
+.carousel-dot:hover {
+  background: transparent;
+}
+
+.button-outline {
+  color: var(--primary-text);
+  background: var(--primary-background);
+}
+
+.button-outline:hover {
+  color: var(--button-text);
+  background: var(--button-background);
+}
+
+.video-feature {
+  display: grid;
+  gap: var(--space-8);
+  max-width: 58rem;
+}
+
+.video-embed {
+  aspect-ratio: 16 / 9;
+}
+
+.video-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Footer */
+.site-footer {
+  margin-block-start: var(--space-16);
+  padding-block: var(--space-6);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.footer-inner p {
+  margin: 0;
+  color: var(--neutral-700);
+  font-size: var(--text-size-sm);
+}
+
+@media (min-width: 760px) {
+  .header-inner {
+    flex-wrap: nowrap;
+    gap: var(--space-8);
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .site-nav {
+    order: 0;
+    width: auto;
+  }
+
+  .site-links,
+  .site-nav.is-open .site-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(var(--space-3), 2vw, var(--space-8));
+    padding: 0;
+  }
+
+  .site-links a {
+    padding-block: var(--space-2);
+    font-size: var(--text-size-sm);
+  }
+
+  .text-columns {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-16);
+  }
+
+  .text-columns > div:only-child {
+    grid-column: 1 / -1;
+  }
+
+  .album-feature {
+    grid-template-columns: minmax(16rem, 0.9fr) 1.1fr;
+    gap: var(--space-12);
+  }
+
+  .album-artwork {
+    min-height: 22rem;
+  }
+
+  .video-feature {
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: start;
+    gap: var(--space-8);
+  }
+}

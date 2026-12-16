@@ -231,7 +231,7 @@ The layout is spacey, and allows the elements to breathe. The images will be the
 
 ## Component notes
 
-
+Use `images/logo.png` as the site logo in the header and footer. Keep it responsive and link it to the home page.
 
 ## Icon usage
 

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This week's album pick on Otherside, with a look back at the previous week.">
+  <title>Otherside — Album of the Week</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="index.html"><img class="site-logo" src="images/logo.png" alt="Otherside home"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="site-links" id="primary-navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="album-of-the-week.html" aria-current="page">Album of the Week</a></li>
+          <li><a href="music-video-of-the-week.html">Music Video of the Week</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="page-heading">
+      <h1>Album of the Week</h1>
+      <p class="intro-copy">One album that I spent the most time with in a given week.</p>
+    </section>
+
+    <section class="album-feature" aria-label="Album of the week carousel">
+      <div class="album-cover-group">
+        <div class="album-artwork">
+          <img id="album-cover" src="images/cold_visions.jpg" alt="Cold Visions album cover by Bladee">
+        </div>
+        <p class="media-genre" id="album-genre"></p>
+      </div>
+
+      <div class="album-details" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow" id="album-week-label">[12/14/26 - 12/21/26]</p>
+        <h2 id="album-title">Cold Visions [2024]</h2>
+        <p class="album-artist" id="album-artist">Bladee</p>
+        <p id="album-reason">Bladee isn’t new to exploring themes such as existentialism, addiction, spirituality, and depression
+          in his works. Cold Visions however takes all these themes and turns them up to 11. The heavy and chaotic
+          production with the constant ad-libs flood the busy soundscape of this album, and makes this listening experience feel like
+          a culmination of everything that Bladee has been building up in his entire discography. A few standout songs
+          for me are “END OF THE ROAD BOYZ”, “DON’T DO DRUGZ”, and “FALSE”. These 3 songs showcase the variety of sounds
+          that this album has to offer, while still retaining the unmistakable sound that Bladee is known for. If this
+          is your first time listening to Bladee, it might be a bit much, but when I was introduced to this album when
+          it first dropped back in April 2024, I fell in love instantly.</p>
+      </div>
+    </section>
+
+    <div class="carousel-controls">
+      <button class="button button-outline carousel-arrow" id="album-previous" type="button"
+        aria-label="Show album from two weeks ago">←</button>
+      <div class="carousel-indicators" role="group" aria-label="Choose an album week">
+        <button class="carousel-dot" type="button" aria-label="Show this week's album" aria-current="true"></button>
+        <button class="carousel-dot" type="button" aria-label="Show last week's album"></button>
+        <button class="carousel-dot" type="button" aria-label="Show album from two weeks ago"></button>
+      </div>
+      <button class="button button-outline carousel-arrow" id="album-next" type="button"
+        aria-label="Show last week's album">→</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="site-title" href="index.html"><img class="site-logo" src="images/logo.png" alt="Otherside home"></a>
+      <p>Website by Danny</p>
+    </div>
+  </footer>
+</body>
+
+</html>

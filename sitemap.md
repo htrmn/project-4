@@ -6,10 +6,8 @@
 | --- | --- |
 | Home | `index.html` |
 | About | `about.html` |
-| Page | `album-of-the-week.html` |
-| Page | `music-video-of-the-week.html` |
-
-Replace both placeholder titles and filenames. Use a unique filename for each page. Add rows for any additional pages
+| Album of the Week | `album-of-the-week.html` |
+| Music Video of the Week | `music-video-of-the-week.html` |
 
 ## Page Content
 
@@ -20,14 +18,13 @@ Replace both placeholder titles and filenames. Use a unique filename for each pa
 ### About
 
 -Why I made this site.
--Credits
 
 ### [Album of the Week]
 
 -Title of album
 -Image of album cover
 -Explanation of why I like this album
--Interactive carousel that will contain the previous week's album
+-Interactive carousel that will contain the previous 2 week's albums
 
 ### [Music Video of the Week]
 

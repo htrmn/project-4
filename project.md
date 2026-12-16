@@ -24,6 +24,10 @@ Visitors should be able to understand that this is a personal website that share
 
 ## Intended experience
 
+The site should feel minimal and let the content speak for itself. 
+
 ### Interactive element
+
+In the album of the week page, there will be a carousel that will let you go back to previous weeks if you want to.
 
 ## Open decisions
